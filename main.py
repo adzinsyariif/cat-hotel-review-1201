@@ -3,7 +3,7 @@
 
 import os
 
-LINE = "1 star. The manager keeps closing the bathroom door for privacy even though I am supposed to supervise all of the plumbing in this hotel."
+LINE = "★☆☆☆☆ Manager locks the bathroom door for 'privacy.' Sir, I supervise all plumbing here. Safety violation."
 
 
 def main() -> None:
