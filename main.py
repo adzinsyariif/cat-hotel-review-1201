@@ -3,7 +3,7 @@
 
 import os
 
-LINE = "★☆☆☆☆ Manager locks the bathroom door for 'privacy.' Sir, I supervise all plumbing here. Safety violation."
+LINE = "★☆☆☆☆ Manager locks the bathroom for 'privacy.' Sir, I supervise all plumbing. That's a safety violation."
 
 
 def main() -> None:
